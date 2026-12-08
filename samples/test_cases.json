@@ -1,0 +1,22 @@
+[
+  {
+    "id": "case_1_login_error",
+    "screenshot": "screenshots/case_1_login_error.png",
+    "description": "I entered my email and password and clicked Sign In. Expected to enter my dashboard, but a red banner says 'Invalid session token (401)'."
+  },
+  {
+    "id": "case_2_checkout_500",
+    "screenshot": "screenshots/case_2_checkout_500.png",
+    "description": "Clicking Pay Now on the checkout page shows HTTP 500 Internal Server Error."
+  },
+  {
+    "id": "case_3_layout_overlap",
+    "screenshot": "screenshots/case_3_layout_overlap.png",
+    "description": "On the Profile settings screen, the Save Changes button overlaps the Cancel button text."
+  },
+  {
+    "id": "case_4_missing_context",
+    "screenshot": "screenshots/case_4_missing_context.png",
+    "description": "Something looks broken on this screen."
+  }
+]
